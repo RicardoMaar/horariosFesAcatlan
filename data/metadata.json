@@ -1,108 +1,108 @@
 {
-  "fecha_actualizacion": "2026-11-22T17:00:02.313Z",
+  "fecha_actualizacion": "2026-11-23T17:00:05.529Z",
   "total_carreras": 17,
   "carreras": {
     "20121": {
       "codigo": "20121",
       "nombre": "Arquitectura",
-      "hash": "2145f571b0609db75ac34c7f1fa8a558c09eae1796a5c4072f6b2099032cd8a0",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "fe7371a73298b0d7a9f5e1cbd04776c6ad9fee54b203bab54c7dc1ae52d391fc",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20226": {
       "codigo": "20226",
       "nombre": "Diseño Gráfico",
-      "hash": "4bc9b2c6864e7cb017039b23c40fd432662b6b3050b2762b1631028cb7b1d4b6",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "9a7be8b40b4f41775691b1083c5028aa5449e9252c61d4bfc7b17cc25c17f6bb",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20321": {
       "codigo": "20321",
       "nombre": "Actuaría",
-      "hash": "679c0e59b7f173d2f4123b9062182acb30578d55ea4689a473c4933a056d3e39",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "da6cf16d5246a027f559ab1dcb952bc19c4ad8f4c05c4bad7f29d12a7046de58",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20421": {
       "codigo": "20421",
       "nombre": "Relaciones Internacionales",
-      "hash": "62d899c8a8a51d86edae0042107fd969767cd7cd52619360b91959c466bfabb7",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "37b689ef0502504fa8ace98112e92bf056bd2da9eb633031d1eb0b78116f8a4c",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20422": {
       "codigo": "20422",
       "nombre": "Ciencias Políticas y Admon. Pública",
-      "hash": "fb4f3d52e7115d13e38d94c17dd8d971c12041e247605066ad1c302106c3155d",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "1e90ce4521e10de01c526ab7cce21beada17dae5584bf1c71d68e1f0523c1b85",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20423": {
       "codigo": "20423",
       "nombre": "Sociología",
-      "hash": "b398f4ee3df8e7910061534a02ce342c6c413fd1a0501fb9ed820b34ab13a163",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "da98eb23e6799137a21b891987c2d7b6a72a303007b4e68f03705dcb5d050614",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20424": {
       "codigo": "20424",
       "nombre": "Periodismo y Comunicación Colectiva",
-      "hash": "5c63f3ffde7a322448760552c751a55e85716aa80c6070999c09cc1d326a4def",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "a8ebd9d9b9118eb7938800ea2b324d1d860dc3b5f72502a6712de88ebd7f5996",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20425": {
       "codigo": "20425",
       "nombre": "Comunicación",
-      "hash": "58110b4d7650bc445eb6149f99698c8b254622938b41fb21f87a639362a442a9",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "b5eff3262a3555f6f137f1388251ea6f6966bbae4d1faf26e3dd26f0fbbf2b6b",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20721": {
       "codigo": "20721",
       "nombre": "Derecho",
-      "hash": "69726eb5b31a19e9d2ad70f0a456d95b27ca22cae696afb7d922a745097f88fc",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "20fdea8df47241530150d9c3c92d85888c1521d9e9d2654e2bda92da768a9110",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "20821": {
       "codigo": "20821",
       "nombre": "Economía",
-      "hash": "08002f3df5ca44d73b4d50cc47762fca126ca7bd553532a19d8fb0749ceb3691",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "c45688d8c5c5705a6a3aa7726757df8306d6d1277f89a112a8ad2f3f9c8e456e",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "21011": {
       "codigo": "21011",
       "nombre": "Filosofía",
-      "hash": "0578d3c77464a4d1390f837a9c9e6fd97999b6f13f8ce0b442e0055ecdd9ae2e",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "3d423b9bc772623d40e5ce5f611f5762e325ccea64edf8f4cdd1c14c0d59ac19",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "21013": {
       "codigo": "21013",
       "nombre": "Lengua y Literatura Hispánicas",
-      "hash": "e2021ef17b0b17edfdecb9a0bc8be27dd0aa0244fe4940d76c34317a04620427",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "fd05af9d7c7bc9ba1d19398eb8c9e7b5b549eb48f76b4c4c4632c6adf9007c9c",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "21021": {
       "codigo": "21021",
       "nombre": "Historia",
-      "hash": "3b83dda83ee443f29377d086ea03f2c7662a920462e93fa8c287f1e676c599c0",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "33481bd7c652ab95d8ddd77249061c3d117374ae426e472ebf0dd35b7c84f7c0",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "21025": {
       "codigo": "21025",
       "nombre": "Pedagogía",
-      "hash": "939b9cdfda2c6a648e443d39acd14f7c9342ee1f3fa027f369daec64ec18590e",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "e3ac4305f0b6463984c0021301da1b3ea1704d8b71b02a5aa2aa3b348b6b6be6",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "21121": {
       "codigo": "21121",
       "nombre": "Ingeniería Civil",
-      "hash": "2d4365623ab1f810f909181795f771f76a55c4424b30517783fd0d29ae28bc94",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "93184f30749e79770d5282073abcb112e0b90a88d1aa3a4b2506714b55462213",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "24022": {
       "codigo": "24022",
       "nombre": "Matemáticas. Apl. y Comp.",
-      "hash": "793e53d9066dfea1979e092e1c4a9d8c42d9044b323f84247d0e47bd134dd212",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "f05717fdeaff562190a6c604eda1bda0dae813cd106bcb688e6cd31247c1adfd",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     },
     "24121": {
       "codigo": "24121",
       "nombre": "Enseñanza de Inglés",
-      "hash": "2e1b19e7c27a538fde0330ea9de280dae0c30991c93a5d1fbf8f3daab6e8abb8",
-      "last_changed": "2026-11-22T17:00:02.313Z"
+      "hash": "61e930c2a1b9743c07f8d90bee9fcedb1f6f6c3a856229300f61024f0125dc29",
+      "last_changed": "2026-11-23T17:00:05.529Z"
     }
   },
   "carreras_faltantes": []
