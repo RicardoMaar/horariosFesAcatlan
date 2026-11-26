@@ -1,7 +1,7 @@
 {
   "codigo": "20821",
   "nombre": "Economía",
-  "fecha_consulta": "2026-11-23T17:00:47.386Z",
+  "fecha_consulta": "2026-11-26T17:00:47.631Z",
   "materias": {
     "2120": {
       "nombre": "ALGEBRA LINEAL",
@@ -2358,7 +2358,7 @@
         },
         {
           "grupo": "1751",
-          "profesor": "Profesor No Asignado",
+          "profesor": "SOBERANIS SANTAMARIA ORBELIN",
           "horarios": [
             {
               "dia": "MA",
